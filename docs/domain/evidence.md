@@ -35,6 +35,15 @@ Candidate information:
 An item can support one claim and challenge another. A new Requirement does not
 alter the historical observation; it may make an interpretation inapplicable.
 
+The [FA1 walkthrough](scenarios/failed-architecture-assumption.md) distinguishes
+preserved provenance from warranted conclusions. A supplier statement remains
+Evidence of what was asserted even if its content is disproved. A five-minute
+test can remain sound Evidence without supporting a 24-hour guarantee. A conditional
+analysis may preserve valid reasoning while its false premise defeats its use to
+justify a particular choice. New findings identify whether the premise was false
+at adoption, changed later, or is still uncertain; recording time is not occurrence
+time. Preserving a historical assessment does not certify an overbroad verdict.
+
 ## Lifecycle and invariants under investigation
 
 Candidate provenance states are `recorded`, `retracted`, and `superseded`.
@@ -50,6 +59,9 @@ state. Availability and fitness-for-use are independent, contextual concerns.
   permitted access conditions explicitly acknowledged by the reviewing authority.
 - Challenged or retracted Evidence triggers review of dependent claims; it does
   not automatically prove their negation.
+- Comparable counterevidence can establish a premise false without retracting the
+  older source. Retraction or source unavailability alone may only remove support.
+  Neither case automatically revokes dependent Decisions or baselines.
 - Evidence sufficiency depends on claim, purpose, risk, method, and applicability.
   Quantity of citations is not an acceptance threshold.
 
