@@ -101,6 +101,10 @@ immediately binding alongside the predecessor until an authorized ending.
 - Existing observations may support a new assessment after explicit applicability
   and coverage review. Reusing Evidence does not reuse an old verdict or rewrite
   the original assessment; a stricter criterion can yield a different finding.
+- A failed solution assumption does not by itself change the obligation or make
+  its desired outcome false. Review affected feasibility, architectural coverage,
+  and satisfaction claims separately. Do not turn a design premise into an unstated
+  condition limiting the Requirement's scope or governing force.
 
 ## Commands
 
