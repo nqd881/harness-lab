@@ -122,6 +122,29 @@ Candidate acceptance tests:
 
 **Validation deliverable:** use Harness v0 to develop a small real application and record harness failures and improvements. A reliable webhook delivery platform has been considered, but no test application has been selected.
 
+### Long-term development sequence
+
+The owner-directed strategy is:
+
+1. **Build Harness v0 after discovery and explicit implementation authorization.**
+   Use the narrow vertical slice above to guide scope recommendations; its exact
+   feature set and completion criteria remain to be established.
+2. **Validate it on small real products.** Start with one bounded product, then
+   test reuse on others. Record delivered outcomes, harness failures, verification
+   gaps, recovery/handoff quality, and operating overhead. Use that evidence to
+   improve the harness rather than relying only on synthetic demonstrations.
+3. **Use a stable Harness version to develop and verify its successor.** Identify
+   the trusted version and the evidence supporting its stability. Keep that
+   version as the governing reference during successor work, with distinguishable
+   versions and independent verification evidence; a successor's own completion
+   claim cannot establish its correctness or authorize replacement of its verifier.
+
+This sequence is long-term project direction, not an implementation-phase change
+or a claim that v0 is already stable. Validation products, stability criteria, and
+successor acceptance checks still need justified recommendations and evidence.
+Apply the [AI delegation policy](../project/ai-delegation.md) and retain the current
+phase and authority constraints throughout.
+
 ## 6. Established direction versus open design choices
 
 ### Established project direction
@@ -148,13 +171,13 @@ Candidate acceptance tests:
 - Requirement acceptance versus governing/activation policy, including refused supersession.
 - Aggregate and bounded-context boundaries; detailed commands, events, guards, and invariants.
 - Storage model (files, database, graph, etc.), event sourcing/CQRS, workflow/orchestration framework, multi-agent scheduling, and service topology.
-- Exact authority delegation, release governance, operational feedback, and UI choices.
+- Future Harness domain authority delegation, release governance, operational feedback, and UI choices.
 
 ## 7. Current position and next step
 
 **Today:** The project is in `domain_discovery`; implementation is disallowed under the existing project-state rules. The existing repository harness (`AGENTS.md`, `CLAUDE.md`, `PROJECT_STATE.yaml`, `PROGRESS.md`, and domain documents) is a research and recovery scaffold, **not the final executable product**.
 
-The CR1 changed-requirement scenario produced key insights about revision-specific satisfaction, preserved evidence, downstream review, and transition authority. The immediate domain question is what happens when a successor Requirement is accepted but supersession of its predecessor is refused. The agent should expose coherent policy alternatives and seek legitimate human decisions rather than choose stakeholder policy unilaterally.
+The CR1 and CR1-RS scenario walkthroughs produced key insights about revision-specific satisfaction, preserved evidence, downstream review, and transition authority. Acceptance/governing force, coexistence, and continued-use policies still need legitimate stakeholder determinations. The agent should recommend a reasoned resolution without choosing stakeholder policy unilaterally. See [PROGRESS.md](../../PROGRESS.md#next) for the recommended next discovery task while those determinations remain pending.
 
 After sufficient scenario validation, consolidate the domain language, bounded contexts, commands/events, authority rules, and guards; then design and implement Harness v0 and test it against a small real application.
 

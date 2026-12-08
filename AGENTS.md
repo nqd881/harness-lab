@@ -21,6 +21,20 @@ Do not assume conversation history is authoritative project state.
 
 Persist important knowledge in the repository.
 
+## AI-first operating model
+
+Follow [AI delegation](docs/project/ai-delegation.md). The owner supplies goals,
+outcomes, priorities, and constraints; ChatGPT and OpenCode select routine technical
+approaches, prioritize bounded work, challenge assumptions, and record justified
+working decisions. Recommend and proceed within delegation rather than repeatedly
+asking the owner to choose technical details.
+
+Obtain owner approval for material goal changes, significant costs,
+security-sensitive or irreversible external actions, and exceptions to established
+constraints. Respect existing scoped authorization, the current project phase,
+and the Git workflow below. This project policy does not ratify unresolved domain
+or external stakeholder policies.
+
 ## Current scope
 
 We are modeling concepts involved in managing software development.

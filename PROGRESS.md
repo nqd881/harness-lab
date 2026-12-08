@@ -81,17 +81,21 @@ remains unchanged in `domain_discovery`, with implementation prohibited.
 
 ## Next
 
-The refused-supersession walkthrough is now documented in CR1-RS. Seek stakeholder
-answers on whether successor acceptance defers governing force or immediately adds
-an obligation, permitted coexistence and activation conditions, who may set that
-policy, and permitted use of the old baseline while its successor is draft.
-Examples have not resolved those choices. Assessment entity identity and
-evidence/endorsement thresholds remain open; do not infer a release process or
-add entities to answer them by default.
+Recommended next task: investigate the already planned failed architecture
+assumption scenario. It can test scoped impact review, preserved Decisions and
+Evidence, and the distinction between retained baseline acceptance and permitted
+continued use without selecting CR1-RS policy. This advances independent discovery
+while stakeholder determinations remain pending. Then investigate shared/retracted
+Evidence and partial replacement; these scenarios were not covered by CR1.
 
-Then continue the already planned failed architecture assumption, shared/retracted
-Evidence, and partial replacement scenarios. Those were not investigated in CR1.
-Record stakeholder resolutions separately from working hypotheses.
+CR1-RS already documents refused supersession. Prepare a reasoned recommendation
+for the appropriately mandated stakeholders on acceptance/governing force,
+coexistence and activation conditions, policy-setting authority, and permitted
+use of the old baseline while its successor is draft. Record an authorized answer
+separately from a working hypothesis; examples and this project's AI delegation
+policy do not resolve those choices. Assessment identity and evidence/endorsement
+thresholds also remain open. Do not infer a release process or add entities by
+default. Implementation remains prohibited.
 
 ## Session record: 2026-10-08
 
@@ -218,6 +222,51 @@ Restart OpenCode to load the revised command. Execution remains agent-directed
 and subject to agent adherence, GitHub availability, and required permissions.
 No domain policy or application source changes are in scope; `PROJECT_STATE.yaml`
 is unchanged, retaining `domain_discovery` and `implementation.allowed: false`.
+
+## Project operating model: 2026-12-08
+
+Assessed the existing instructions, domain authority guidance, and product vision.
+No dedicated AI delegation policy existed. Existing guidance encouraged challenging
+assumptions but did not delegate routine technical decisions or define project
+approval boundaries. The product vision already proposed v0 and validation on a
+real application; it did not record stable-version development of a successor.
+
+Task branch: `task/ai-first-delegation`, starting from synchronized `main` at
+`0a1c11975733e59c1481094c9efc50ad98d0c5d4`. Scope: `AGENTS.md`,
+`docs/project/ai-delegation.md`, `docs/visions/product-shape.md`, and this progress
+record. Preflight confirmed a clean tree, expected origin, working GitHub
+authentication, and previous task PR #2 merged into `main`. Fetch and fast-forward
+synchronization succeeded; local `main` equaled `origin/main` before branching.
+
+Established the owner-requested operating policy in `docs/project/ai-delegation.md`
+and linked it concisely from `AGENTS.md`. AI may select approaches, order routine
+tasks within owner priorities, challenge assumptions, and record justified working
+decisions. It should recommend and execute within delegation, escalating material
+goal changes, significant costs, security-sensitive or irreversible external
+actions, and constraint exceptions. Existing Git standing authorization and every
+safety/approval check remain in force.
+
+Extended the existing product vision with the owner-directed sequence: build v0
+after authorized phase transition, validate on small real products, then use a
+stable version to develop and verify its successor. This is strategic direction,
+not a selected validation product, settled v0 scope, or permission to implement.
+
+Project working choices are distinct from modeled domain adoption/acceptance.
+No external stakeholder policy was ratified. W2/D3, CR1-RS governing force,
+coexistence, policy-setting authority, continued-use permissions, assessment
+identity, and evidence thresholds remain open. Prioritized the failed architecture
+assumption walkthrough as an AI working decision under this policy for the reason
+recorded above; revisit that ordering when stakeholder answers or owner priorities
+change. `PROJECT_STATE.yaml` is unchanged in `domain_discovery` with
+`implementation.allowed: false`.
+
+Verification: reviewed all changed/new documentation for scope, credentials,
+consistency with the domain authority model, and local link targets/headings;
+no issues found. `git diff --check` passed. Confirmed no diff from the task's
+starting commit in project state, domain documents, or the existing completion
+command; the Git workflow section in `AGENTS.md` is unchanged. No application
+build or tests apply to this documentation-only work. Staged review, commit,
+remote hash confirmation, and draft-PR results belong in the PR/completion report.
 
 ## Implementation
 
