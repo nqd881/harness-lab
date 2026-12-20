@@ -15,7 +15,9 @@ answer is documented.
   may mix entities and reference artifacts. Question, Revision, Trace Link,
   Authority, and assessments are still supporting candidates. Determine which
   have their own continuity, commands, and histories rather than assigning each
-  a separate entity by default.
+  a separate entity by default. FA1 also tests an assumption as an identifiable
+  premise; does reuse/reassessment require independent assumption identity, or
+  are exact propositions in existing records sufficient?
 
 ## Idea
 
@@ -88,7 +90,9 @@ answer is documented.
 - **A4: How do intent and actual structure relate?** Who owns conformance findings,
   drift handling, and architecture exceptions? When does observed drift require
   a new baseline versus correction of implementation? Baseline acceptance alone
-  is neither deployment nor Requirement satisfaction.
+  is neither deployment nor Requirement satisfaction. FA1 adds conformance to a
+  flawed reference: how are correction, in-use containment, and past effects
+  coordinated without making baseline disposition an operational authorization?
 
 ## Evidence
 
@@ -139,9 +143,11 @@ The changed-Requirement scenario now has an initial walkthrough in
 [CR1](scenarios/changed-requirement-after-implementation.md) and a focused refused
 supersession follow-up in [CR1-RS](scenarios/refused-requirement-supersession.md).
 Resolve their activation and continued-use questions with stakeholders before
-treating the replacement workflow as settled. Failed architecture assumptions,
-retracted Evidence used by multiple Decisions, and partial baseline replacement
-remain uninvestigated here.
+treating the replacement workflow as settled. The failed-assumption scenario now
+has an initial walkthrough in [FA1](scenarios/failed-architecture-assumption.md).
+Next investigate retracted Evidence used by multiple Decisions, then partial
+baseline replacement. These remain uninvestigated; counterevidence in FA1 does not
+settle Evidence retraction authority or source-loss consequences.
 
 ## CR1 findings: changed Requirement
 
@@ -207,3 +213,56 @@ by the refusal. No question ID is resolved and no policy branch is selected.
 Next focused step: obtain stakeholder determinations on these policy alternatives
 and mandates. The refusal case has been walked through; it must not be repeated
 as if examples alone could ratify activation or continued-use policy.
+
+## FA1 findings: failed architecture assumption
+
+[FA1](scenarios/failed-architecture-assumption.md) tests an accepted payment
+baseline whose provider-only retry structure relies on a false 24-hour
+deduplication premise. Comparable Evidence and structural analysis establish a
+Requirement violation and scoped inconsistency, while the in-use implementation
+can still conform to the reference. This is a hypothetical model test: no question
+ID is resolved and no operational permission or stakeholder policy is established.
+
+- **B2/S3:** Is an assumption's exact proposition/context within Decision and
+  baseline premises enough to track reuse and corrections? When does independent
+  continuity justify another concept? If the same selected outcome is retained
+  on independent new grounds, is that a new Decision revision or an assessment?
+  Working recommendation: preserve the old rationale and record new grounds
+  explicitly; do not add an entity or reaffirmation lifecycle without need.
+- **E1/E2/E3:** A supplier statement can remain authentic Evidence of an assertion
+  whose content is false. What suffices to establish false-from-start versus
+  later-changed conditions, and who endorses that retrospective reach? Comparable
+  counterevidence need not wait for producer retraction. Retraction authority and
+  shared-source consequences remain for the next scenario, not resolved here.
+- **S1/E2/W2:** A demonstrated contradiction can be reported as `inconsistent`
+  before authorized revocation; a lost justification alone may only warrant
+  review. Which findings need endorsement, and how are conflicting reviewers,
+  partial coverage, and stale downstream summaries presented without overstating
+  either certainty or universal invalidity?
+- **A1/A4/R1/R2:** A conforming implementation can fail an unchanged Requirement.
+  What trace and coverage account is sufficient to identify affected Decisions,
+  baselines, feasibility/coverage and satisfaction findings, external readiness
+  reports, and actual deployments? Where are these records owned, and how are
+  incomplete links handled without claiming impact closure? FA1 identifies needs,
+  not new entities or a general aggregation algorithm.
+- **D3/S2/W2:** When a premise was already false at adoption, who determines whether
+  original approval guards were unmet, whether the action was authorized but based
+  on bad information, and what remedial disposition is required? Preserve the
+  adoption and cited Evidence without certifying every old conclusion. Who can
+  correct an overbroad historical assessment without erasing it or implicitly
+  rescinding a distinct authorization?
+- **A3/A4/S2/W1/W2:** While the architecture is in use, who may require containment,
+  permit bounded continued use, authorize a repair/rollout, or mandate recovery of
+  past effects? What triggers blocking, deadlines, emergency action, or automatic
+  policy consequences? Working recommendation: expose live exposure promptly and
+  use existing scoped mandates; neither retained acceptance, known inconsistency,
+  nor urgency invents those permissions. No universal freeze or permission to
+  continue is selected. Retirement must preserve the old deployment's reference.
+- **R3/D3:** A failed solution does not waive its obligation. If consequences affect
+  contractual or regulated scope, whose external mandate is needed in addition to
+  local architecture/operations authority? FA1's internal obligations cannot
+  establish that policy, or CR1-RS acceptance/governing-force policy.
+
+Recommended independent discovery: shared/retracted Evidence used by multiple
+Decisions, contrasting loss of support with proof that a premise is false.
+Stakeholder determinations on continued-use authority and CR1-RS remain pending.

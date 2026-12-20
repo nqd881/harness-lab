@@ -55,6 +55,15 @@ accepted baseline have one identity or distinct identities remains open.
 Explicit unresolved uncertainty, scoped to the matter needing clarification.
 A Question is not a discussion activity or a proposed Decision.
 
+## Assumption
+
+A proposition relied upon in reasoning or approval whose truth is taken as a
+premise in a stated context. It is not thereby an obligation, an adopted Decision,
+or an independently managed entity. Identify its exact content and dependent
+claims when used in a commitment. Contrary Evidence can defeat the premise without
+revoking the commitment; [FA1](scenarios/failed-architecture-assumption.md) tests
+that distinction. Independent assumption identity remains open (B2/S3).
+
 ## Evidence
 
 Identifiable information offered to support or challenge a specific claim in a

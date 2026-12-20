@@ -33,6 +33,12 @@ review. Findings retain subject revisions, context, checks, rationale, actor,
 time, and Evidence. How freshness and multiple conflicting findings are handled
 remains open. Consistency does not decide whether a Question's answer is true.
 
+In [FA1](scenarios/failed-architecture-assumption.md), Evidence establishes a
+false premise; a separate structural/obligation comparison establishes inconsistency.
+Neither requires first revoking an adoption. `needs_review` is not a permanent
+substitute for reporting a demonstrated contradiction. Conversely, loss of one
+justification does not necessarily contradict the selected architecture.
+
 ## Revision and lifecycle
 
 Requirements, Decisions, and baseline candidates have revision-specific review
@@ -105,6 +111,18 @@ an uncertain finding into human approval. Whether human endorsement is required
 for a consistency or satisfaction judgment depends on consequences and risk;
 release/compliance authorization is distinct from reporting a test result.
 Exact delegation, quorum, external mandates, and escalation rules remain open.
+
+Authority governs binding consequences, not the truth of a proposition. Preserving
+an authorization records what occurred; it does not certify every premise or
+protect an unsound earlier assessment. Retrospective defects need explicit review,
+not deletion or a claim that approval made the conclusion true. An assessment's
+review or correction does not itself rescind a separate authorization that used it.
+
+For an already-in-use system, architecture disposition, obligation disposition,
+and operational containment/continued use need their respective mandates. A new
+reference does not modify running systems or remedy past effects. Automatic pauses,
+expiry, or emergency powers would need an established authorized policy and scoped
+trigger; neither retained acceptance nor urgency supplies that policy (S2/W1/W2).
 
 Authority to accept a successor does not implicitly authorize a separate request
 to end its predecessor. An explicit disposition authorization must cover that

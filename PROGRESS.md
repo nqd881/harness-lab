@@ -81,12 +81,12 @@ remains unchanged in `domain_discovery`, with implementation prohibited.
 
 ## Next
 
-Recommended next task: investigate the already planned failed architecture
-assumption scenario. It can test scoped impact review, preserved Decisions and
-Evidence, and the distinction between retained baseline acceptance and permitted
-continued use without selecting CR1-RS policy. This advances independent discovery
-while stakeholder determinations remain pending. Then investigate shared/retracted
-Evidence and partial replacement; these scenarios were not covered by CR1.
+Recommended next task: investigate shared/retracted Evidence used by multiple
+Decisions. FA1 now distinguishes comparable counterevidence that disproves a
+premise from loss of support without proof of its negation. Test per-claim reuse,
+independent grounds, producer/reviewer authority, and downstream review while
+preserving historical Decisions and Evidence. Then investigate partial baseline
+replacement. Neither scenario is settled by FA1 or CR1.
 
 CR1-RS already documents refused supersession. Prepare a reasoned recommendation
 for the appropriately mandated stakeholders on acceptance/governing force,
@@ -267,6 +267,61 @@ starting commit in project state, domain documents, or the existing completion
 command; the Git workflow section in `AGENTS.md` is unchanged. No application
 build or tests apply to this documentation-only work. Staged review, commit,
 remote hash confirmation, and draft-PR results belong in the PR/completion report.
+
+## Session record: 2026-12-08 — failed architecture assumption
+
+Investigated FA1 in `docs/domain/scenarios/failed-architecture-assumption.md`.
+The hypothetical payment provider deduplicates for ten minutes, not the assumed
+24 hours. A conforming, already-in-use implementation can therefore violate its
+unchanged no-second-charge Requirement. The walkthrough traces the false premise,
+Decision rationale, baseline coverage, dependent reporting/readiness claims, and
+actual use separately. It supplies commands, guards, refusal cases, actors and
+mandate limits, scoped stopping reasons, and counterexamples; no real product was
+evaluated and no stakeholder Decision or operational authorization was made.
+
+Task branch: `task/failed-architecture-assumption`, starting at synchronized
+`main` commit `c2d61f8f3c76a56c4367e1ffdffd42d00254a904`. Preflight confirmed a
+clean tree, expected origin, authenticated GitHub access, and previous task PR #3
+merged into `main`. Fetch/fast-forward succeeded and local `main` equaled
+`origin/main`. Owned scope: this progress record, the new FA1 scenario, glossary,
+Decision/Requirement/Architecture Baseline documents, Evidence, relationships,
+state/authority guidance, and open questions.
+
+AI working decision under `docs/project/ai-delegation.md`: model an assumption as
+an exact contextual premise within existing records for this investigation, rather
+than introduce another entity/lifecycle. This is the simplest approach supported
+by FA1; independent continuity has not been demonstrated. Revisit B2/S3 if reuse,
+correction, or authorization history cannot be represented faithfully this way.
+This working choice is not a modeled adoption or stakeholder policy determination.
+
+Findings sharpen the existing model: preserved authorization/provenance does not
+certify historical truth or current fitness for reliance; a demonstrated scoped
+contradiction need not await revocation to be reported; a failed solution does not
+change its obligation. New Evidence can defeat a claim without retracting its old
+source. A five-minute finding and structural conformance may remain sound while
+24-hour coverage fails. Impact follows necessary premises and contexts, including
+external assessments and in-use systems, not every graph connection. Missing links
+are an unresolved coverage gap, not proof of no impact.
+
+Updated related invariants and relationships for those distinctions. Explicit
+uncertainties remain in existing question IDs: assumption/reaffirmation identity,
+Evidence sufficiency and endorsement, retrospective approval defects, impact
+coverage/ownership, in-use containment and continued-use permissions, emergency
+policy, and external mandates. CR1-RS governing force, coexistence, activation,
+policy-setting authority, and old-baseline use remain unresolved. Recommended next
+task is the shared/retracted Evidence scenario for the reason recorded above.
+
+Changes are domain/scenario/progress documentation only. `PROJECT_STATE.yaml`
+remains unchanged in `domain_discovery` with `implementation.allowed: false`.
+
+Verification: reviewed FA1 against the related entity, Evidence, relationship,
+state/authority, CR1, and CR1-RS documents; checked local link targets/headings,
+claim/context boundaries, hypothetical-fact labels, and unresolved policy IDs.
+No contradictions or unintended policy resolutions found. Reviewed task-owned
+content for credentials and unintended/generated files; no issues found.
+`git diff --check` passed. No application build or tests apply. Final staged
+checks, commit, confirmed remote push, and draft-PR evidence belong in the PR
+and completion report.
 
 ## Implementation
 

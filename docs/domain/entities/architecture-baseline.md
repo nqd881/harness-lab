@@ -32,6 +32,10 @@ domain never needs a controlled reference point; that hypothesis remains testabl
   humans, approving authority, and cited Evidence.
 - Predecessor/successor references, change summary, and review triggers.
 
+Where acceptance relies on an assumption, identify the proposition, its context,
+and which coverage or structural claims depend on it. A premise in rationale is
+not automatically a condition ending the baseline's governing force.
+
 The baseline fixes references; it need not own the descriptions, Requirements,
 Decisions, or Evidence. Diagrams and documents are representations, not necessarily
 domain entities. Actual deployed structure and conformance assessments are
@@ -74,6 +78,12 @@ pending review. Parallel baselines can govern different scopes or variants.
   requires explicit scope disposition, not accidental loss of coverage.
 - Upstream changes and observed implementation drift trigger review. They do not
   rewrite the baseline, prove it invalid, or revoke its acceptance automatically.
+- A disproved premise triggers review of the claims that rely on it. A scoped
+  analysis may establish `inconsistent` before any authorized disposition; retained
+  acceptance does not make those claims sound or authorize continued use.
+- A system can conform to an accepted baseline yet fail an addressed Requirement.
+  Conformance to a flawed reference is not satisfaction; correcting the reference
+  neither changes the deployed system nor repairs prior effects by itself.
 
 ## Commands
 
@@ -121,6 +131,11 @@ approval. Review return follows the review mandate. Exact multi-party approval
 policy remains open.
 
 ## Open questions
+
+The [FA1 walkthrough](../scenarios/failed-architecture-assumption.md) demonstrates
+a false provider assumption, an inconsistent coverage claim, and an in-use system
+that conforms but fails its obligation. It does not establish assumption entity
+identity, automatic use restrictions, or retrospective approval-defect policy.
 
 See [A1-A4](../open-questions.md#architecture): whether the baseline is the right
 core abstraction, candidate identity, coexistence/partial replacement, and how

@@ -67,6 +67,13 @@ context. Failed assumptions affect consistency and applicability separately.
 - Incompatible adopted resolutions in overlapping scope trigger an explicit
   conflict. Later timestamps alone do not resolve the conflict.
 - Loss of supporting Evidence triggers impact review, not automatic revocation.
+- A false assumption defeats the rationale that needs it, not necessarily every
+  reason for the selected outcome. Establish the dependent claim and contradiction
+  separately. Report a demonstrated conflict without waiting for revocation; a
+  permitted disposition cannot make the false proposition true.
+- Preserve adoption as an action without certifying that every historical premise
+  was true or every approval guard was correctly met. Retrospective challenges and
+  new grounds for retaining a choice are explicit additions, not rewritten history.
 
 ## Commands
 
@@ -116,6 +123,11 @@ are deliberately unresolved. External mandates need provenance and local handlin
 not an invented local decision-maker.
 
 ## Open questions
+
+The [FA1 walkthrough](../scenarios/failed-architecture-assumption.md) separates a
+false premise, unsound present reliance, and an adopted choice's disposition.
+Whether retaining the same outcome on new grounds needs a new Decision revision
+or a separate reassessment remains B2/S3; FA1 does not invent a reaffirm command.
 
 See [D1-D3](../open-questions.md#decision): when kinds require distinct concepts,
 approval records versus substantive Decisions, and joint/external authority.

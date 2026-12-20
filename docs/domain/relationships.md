@@ -18,6 +18,7 @@ meaning and applicability; arbitrary connectivity does not imply change impact.
 | Baseline incorporates Decision revision | Fixes applicable choices and consequences | All Decisions are owned by that baseline |
 | Baseline fixes description revisions | Provides an accepted architectural reference | Descriptions or deployed systems cannot evolve independently |
 | Evidence supports/challenges claim | Gives grounds for a contextual judgment | Evidence authorizes a transition or is always conclusive |
+| Claim relies on assumption | Identifies an exact contextual proposition needed by the rationale, coverage, or finding | Every citation is a necessary dependency, or the premise is an independent entity |
 | Assessment evaluates scoped subject | Records consistency, satisfaction, or conformance findings | Findings change the subject's lifecycle automatically |
 
 Each core concept can have zero or many links during discovery. Requirements may
@@ -81,6 +82,23 @@ premises or treat R2 as merely prospective without a policy basis. Under deferre
 force, review addresses an accepted future obligation; under immediate concurrent
 force, it addresses an additional current obligation. Old coverage does not prove
 new coverage, and neither branch automatically retires B1 or activates draft BC2.
+
+The [failed-assumption walkthrough FA1](scenarios/failed-architecture-assumption.md)
+starts from a disproved provider guarantee rather than a changed obligation.
+Trace the exact premise into Decisions, baseline coverage, and dependent reporting
+and readiness claims. Review Requirements' feasibility/coverage and satisfaction
+without assuming the obligations themselves must change. A different variant or
+independently justified claim can be unaffected even when it shares the provider.
+
+Include actual in-use systems and externally held assessments when checking impact;
+missing links are a coverage gap, not proof of no dependency. For each candidate,
+record the dependency path and affected/unaffected rationale or outstanding check.
+Distinguish false-from-start premises from later context changes. A demonstrated
+contradiction can establish scoped inconsistency while adoption/acceptance remains;
+preserving history does not keep its disproved conclusions fit for present reliance.
+Changing one Decision's disposition does not silently replace its revision inside
+any accepted baseline. Continued use and operational consequences need the relevant
+authority independently of architecture review.
 
 ## Authority boundaries
 
