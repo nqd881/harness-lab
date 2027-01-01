@@ -10,6 +10,8 @@ We are NOT currently implementing the harness application.
 The current goal is to understand the domain well enough that an
 implementation can later be derived from it.
 
+See the [roadmap](docs/project/roadmap.md) for milestones and review criteria.
+
 ## Start every session by reading
 
 1. `PROJECT_STATE.yaml`

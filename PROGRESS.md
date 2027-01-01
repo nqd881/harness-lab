@@ -2,7 +2,8 @@
 
 ## Current stage
 
-Harness domain discovery.
+Harness domain discovery. See the [Agent Harness roadmap](docs/project/roadmap.md)
+for milestones and the conditions for moving beyond discovery.
 
 ## Current objective
 
@@ -86,8 +87,9 @@ remains unchanged in `domain_discovery`, with implementation prohibited.
 
 ## Next
 
-**Recommended: Batch 2, domain discovery only.** After the Batch 1.2 PR merges
-and [new-task preflight](AGENTS.md#before-starting-a-new-work-unit) succeeds:
+**Recommended: Batch 2, domain discovery only.** After the previous task PR
+merges into `main` and [new-task preflight](AGENTS.md#before-starting-a-new-work-unit)
+succeeds:
 
 1. Document one ordinary capability from priority, readiness and scoped
    permission through interrupted work, a changed starting revision and
@@ -369,6 +371,24 @@ Verification: entry-point self-review, scope, scenario consistency, question
 references, local links and whitespace. No new fresh-session test or product
 evaluation. `PROJECT_STATE.yaml` remains unchanged in `domain_discovery` with
 `implementation.allowed: false`.
+
+## Session record: Agent Harness roadmap
+
+Branch `task/project-roadmap` started at synchronized `main` commit
+`9dc0e45a192445144d38917531b3de3b5053a9b4` after a clean preflight and
+confirmation that PR #5 merged into `main`. Added `docs/project/roadmap.md`
+and linked it from `README.md`, `AGENTS.md` and this progress record.
+
+The roadmap separates recorded findings and long-term direction from proposed
+review criteria. The 2A/2B labels preserve the [investigation order](#next).
+Neither walkthrough has started. `PROJECT_STATE.yaml` remains unchanged in
+`domain_discovery` with `implementation.allowed: false`.
+
+Self-review: checked the entry points, relative links and headings, coverage
+counts and consistency with the product vision and current permissions.
+Confirmed the Git workflow is unchanged. `git diff --check` and a separate
+whitespace check of the new file passed. The map still awaits a fresh-session
+test.
 
 ## Implementation
 
