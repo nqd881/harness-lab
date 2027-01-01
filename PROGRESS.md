@@ -6,7 +6,12 @@ Harness domain discovery.
 
 ## Current objective
 
-Model:
+Test whether the [Batch 1.2 domain map](docs/domain/HARNESS_DOMAIN_MAP.md)
+lets a fresh worker explain which action is permitted, on what basis, how to
+demonstrate its outcome and what would change that answer. Start with
+[one ordinary capability](#next) in domain documentation only.
+
+The broader [project objective](PROJECT_STATE.yaml) remains to model:
 
 - Idea
 - Requirement
@@ -81,21 +86,32 @@ remains unchanged in `domain_discovery`, with implementation prohibited.
 
 ## Next
 
-Recommended next task: investigate shared/retracted Evidence used by multiple
-Decisions. FA1 now distinguishes comparable counterevidence that disproves a
-premise from loss of support without proof of its negation. Test per-claim reuse,
-independent grounds, producer/reviewer authority, and downstream review while
-preserving historical Decisions and Evidence. Then investigate partial baseline
-replacement. Neither scenario is settled by FA1 or CR1.
+**Recommended: Batch 2, domain discovery only.** After the Batch 1.2 PR merges
+and [new-task preflight](AGENTS.md#before-starting-a-new-work-unit) succeeds:
 
-CR1-RS already documents refused supersession. Prepare a reasoned recommendation
-for the appropriately mandated stakeholders on acceptance/governing force,
-coexistence and activation conditions, policy-setting authority, and permitted
-use of the old baseline while its successor is draft. Record an authorized answer
-separately from a working hypothesis; examples and this project's AI delegation
-policy do not resolve those choices. Assessment identity and evidence/endorsement
-thresholds also remain open. Do not infer a release process or add entities by
-default. Implementation remains prohibited.
+1. Document one ordinary capability from priority, readiness and scoped
+   permission through interrupted work, a changed starting revision and
+   integrated verification. Test whether a returning worker can identify what
+   remains permitted, what to recheck and which result covers the combination.
+2. Reuse [CR1](docs/domain/scenarios/changed-requirement-after-implementation.md),
+   [CR1-RS](docs/domain/scenarios/refused-requirement-supersession.md) and
+   [FA1](docs/domain/scenarios/failed-architecture-assumption.md). Vary one
+   shared source: test loss of support across Decisions without assuming
+   disproof. Check independent grounds, producer/reviewer mandates and
+   downstream reliance while preserving earlier findings and authorizations.
+
+This ordering tests gaps in ordinary work and recovery before another detailed
+exception. Keep partial replacement available if retained scope would change
+the model (R4/A3). The [map](docs/domain/HARNESS_DOMAIN_MAP.md#coverage-checks)
+identifies the checks and their limits.
+
+The [CR1-RS policy questions](docs/domain/open-questions.md#cr1-rs-findings-refused-supersession)
+remain for appropriately mandated stakeholders: acceptance versus activation,
+coexistence, who can set those rules, and use of the old baseline while its
+successor is in draft. Keep recommendations separate from authorized answers.
+Examples and this project's AI delegation cannot settle those choices.
+Assessment identity and evidence/endorsement thresholds also remain open.
+Implementation remains prohibited.
 
 ## Session record: 2026-10-08
 
@@ -322,6 +338,37 @@ content for credentials and unintended/generated files; no issues found.
 `git diff --check` passed. No application build or tests apply. Final staged
 checks, commit, confirmed remote push, and draft-PR evidence belong in the PR
 and completion report.
+
+## Session record: 2027-01-02 — Batch 1.2 domain coverage
+
+Added the [domain map](docs/domain/HARNESS_DOMAIN_MAP.md), refined existing
+[questions](docs/domain/open-questions.md) on conflicting external records,
+interrupted attempts and permission after change, and updated this progress
+record. Branch `task/domain-coverage-review`
+started at `d99f819cfa197e6ba8f0f83b022c06807fc76a4f` after a clean preflight,
+confirmation of PR #4 merged into `main` and synchronization with `origin/main`.
+
+AI working decision under [project delegation](docs/project/ai-delegation.md):
+follow the owner's priority for breadth before more walkthroughs. The earlier
+recommendation to investigate shared Evidence next becomes a focused Batch 2
+variation. The [CR1 recovery experiment](notes/observations.md) demonstrated
+recovery for that case and flagged vocabulary growth. Use existing records
+and scoped histories first; revisit identity if a distinct correction, mandate
+or history would otherwise be lost.
+
+All eight checks have a place. Two rows draw on existing scenario findings.
+The five work and change cases and the shared-source variation remain
+hypotheses. The map separates expected outcomes, actual work and use, evidence
+and authority. It identifies what to preserve across interruptions, what can
+be referenced externally and where observation or prevention may fail.
+Ownership, evidence thresholds, delegated and policy-setting mandates,
+activation, coexistence and continued use remain open. No stakeholder policy
+was decided and no Batch 2 walkthrough was performed.
+
+Verification: entry-point self-review, scope, scenario consistency, question
+references, local links and whitespace. No new fresh-session test or product
+evaluation. `PROJECT_STATE.yaml` remains unchanged in `domain_discovery` with
+`implementation.allowed: false`.
 
 ## Implementation
 
