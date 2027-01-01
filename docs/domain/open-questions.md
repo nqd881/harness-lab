@@ -11,13 +11,17 @@ answer is documented.
   identity, evaluations, and release authorizations, or only reference them?
   Working position: do not infer ownership from a necessary relationship.
   Test against an external issue tracker, test service, and regulatory approval.
+  If records disagree, what establishes which combined revision was tested and
+  which was deployed? Which outside edits could the harness prevent or detect?
 - **B2: Which concepts merit independent identity?** The four core candidates
   may mix entities and reference artifacts. Question, Revision, Trace Link,
   Authority, and assessments are still supporting candidates. Determine which
   have their own continuity, commands, and histories rather than assigning each
   a separate entity by default. FA1 also tests an assumption as an identifiable
   premise; does reuse/reassessment require independent assumption identity, or
-  are exact propositions in existing records sufficient?
+  are exact propositions in existing records sufficient? Can a work history
+  distinguish interrupted and repeated attempts across sessions without giving
+  each attempt an independent lifecycle?
 
 ## Idea
 
@@ -135,7 +139,9 @@ answer is documented.
   commitments and reversals for accountable humans. Can policy authorize bounded
   agent dispositions, and how is the mandate established? Specify reviewer
   permissions, cross-scope approvals, emergency changes, and escalation without
-  equating edit access with authority.
+  equating edit access with authority. After the starting revision changes,
+  which permissions survive for inspection, resumption or integration (S2)?
+  Who can reconcile an outside change whose authorization remains unknown?
 
 ## Next discovery scenarios
 
@@ -145,9 +151,13 @@ supersession follow-up in [CR1-RS](scenarios/refused-requirement-supersession.md
 Resolve their activation and continued-use questions with stakeholders before
 treating the replacement workflow as settled. The failed-assumption scenario now
 has an initial walkthrough in [FA1](scenarios/failed-architecture-assumption.md).
-Next investigate retracted Evidence used by multiple Decisions, then partial
-baseline replacement. These remain uninvestigated; counterevidence in FA1 does not
-settle Evidence retraction authority or source-loss consequences.
+
+The [Batch 1.2 map](HARNESS_DOMAIN_MAP.md) recommends testing an ordinary
+capability through interrupted work and integrated verification first. Then
+reuse CR1/CR1-RS and FA1 with a focused variation: retract a source shared by
+multiple Decisions. FA1's counterevidence leaves retraction authority and
+source-loss consequences open. Revisit partial replacement if retained scope
+would change the model (R4/A3). See [current ordering](../../PROGRESS.md#next).
 
 ## CR1 findings: changed Requirement
 
@@ -233,7 +243,7 @@ ID is resolved and no operational permission or stakeholder policy is establishe
   whose content is false. What suffices to establish false-from-start versus
   later-changed conditions, and who endorses that retrospective reach? Comparable
   counterevidence need not wait for producer retraction. Retraction authority and
-  shared-source consequences remain for the next scenario, not resolved here.
+  shared-source consequences remain for the Batch 2 variation.
 - **S1/E2/W2:** A demonstrated contradiction can be reported as `inconsistent`
   before authorized revocation; a lost justification alone may only warrant
   review. Which findings need endorsement, and how are conflicting reviewers,
@@ -263,6 +273,6 @@ ID is resolved and no operational permission or stakeholder policy is establishe
   local architecture/operations authority? FA1's internal obligations cannot
   establish that policy, or CR1-RS acceptance/governing-force policy.
 
-Recommended independent discovery: shared/retracted Evidence used by multiple
-Decisions, contrasting loss of support with proof that a premise is false.
+FA1 follow-up: shared/retracted Evidence used by multiple Decisions, contrasting
+loss of support with proof that a premise is false.
 Stakeholder determinations on continued-use authority and CR1-RS remain pending.
