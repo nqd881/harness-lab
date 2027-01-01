@@ -26,6 +26,9 @@ We are currently studying concepts such as:
 
 Application implementation is intentionally out of scope for now.
 
+See the [Agent Harness roadmap](docs/project/roadmap.md) for the discovery
+review and the proposed route to Harness v0.
+
 ## Product Vision
 
 See [Product Shape](docs/visions/product-shape.md)
